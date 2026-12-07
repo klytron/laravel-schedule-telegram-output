@@ -5,6 +5,8 @@
 [![License](https://img.shields.io/packagist/l/klytron/laravel-schedule-telegram-output.svg?style=flat-square)](https://packagist.org/packages/klytron/laravel-schedule-telegram-output)
 [![GitHub Stars](https://img.shields.io/github/stars/klytron/laravel-schedule-telegram-output?style=flat-square)](https://github.com/klytron/laravel-schedule-telegram-output/stargazers)
 
+**Case study:** [https://www.klytron.com/portfolio/laravel-task-schedule-telegram-output-package](https://www.klytron.com/portfolio/laravel-task-schedule-telegram-output-package)
+
 A Laravel package to send scheduled job outputs to Telegram with robust formatting, execution duration and exit code metrics, and flexible configuration.
 
 ---
